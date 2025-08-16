@@ -1,0 +1,8 @@
+# Discord Webhook URL（必須）
+# 通知を送信したいチャンネルのwebhook URLを設定
+# チャンネルで右クリック → 編集 → インテグレーション → Webhook で作成
+DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/your_webhook_url_
+
+# 通知の間隔（秒）
+# 0に設定すると定期通知は無効になります
+NOTIFICATION_INTERVAL=60
